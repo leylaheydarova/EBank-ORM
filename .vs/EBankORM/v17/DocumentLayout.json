@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EBankORM\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A37F33A3-5DC5-4F25-B69B-A9D18E3F7CA4}|EBankORM\\EBankORM.csproj|d:\\programming\\teaching\\codeacademy\\practices\\ebankorm\\ebankorm\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A37F33A3-5DC5-4F25-B69B-A9D18E3F7CA4}|EBankORM\\EBankORM.csproj|solutionrelative:ebankorm\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A37F33A3-5DC5-4F25-B69B-A9D18E3F7CA4}|EBankORM\\EBankORM.csproj|d:\\programming\\teaching\\codeacademy\\practices\\ebankorm\\ebankorm\\contexts\\ebankdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A37F33A3-5DC5-4F25-B69B-A9D18E3F7CA4}|EBankORM\\EBankORM.csproj|solutionrelative:ebankorm\\contexts\\ebankdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A37F33A3-5DC5-4F25-B69B-A9D18E3F7CA4}|EBankORM\\EBankORM.csproj|d:\\programming\\teaching\\codeacademy\\practices\\ebankorm\\ebankorm\\models\\credittype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A37F33A3-5DC5-4F25-B69B-A9D18E3F7CA4}|EBankORM\\EBankORM.csproj|solutionrelative:ebankorm\\models\\credittype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A37F33A3-5DC5-4F25-B69B-A9D18E3F7CA4}|EBankORM\\EBankORM.csproj|d:\\programming\\teaching\\codeacademy\\practices\\ebankorm\\ebankorm\\models\\credit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A37F33A3-5DC5-4F25-B69B-A9D18E3F7CA4}|EBankORM\\EBankORM.csproj|solutionrelative:ebankorm\\models\\credit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EBankDbContext.cs",
+              "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EBankORM\\EBankORM\\Contexts\\EBankDbContext.cs",
+              "RelativeDocumentMoniker": "EBankORM\\Contexts\\EBankDbContext.cs",
+              "ToolTip": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EBankORM\\EBankORM\\Contexts\\EBankDbContext.cs",
+              "RelativeToolTip": "EBankORM\\Contexts\\EBankDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T06:12:14.307Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Credit.cs",
+              "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EBankORM\\EBankORM\\Models\\Credit.cs",
+              "RelativeDocumentMoniker": "EBankORM\\Models\\Credit.cs",
+              "ToolTip": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EBankORM\\EBankORM\\Models\\Credit.cs",
+              "RelativeToolTip": "EBankORM\\Models\\Credit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T06:08:30.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CreditType.cs",
+              "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EBankORM\\EBankORM\\Models\\CreditType.cs",
+              "RelativeDocumentMoniker": "EBankORM\\Models\\CreditType.cs",
+              "ToolTip": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EBankORM\\EBankORM\\Models\\CreditType.cs",
+              "RelativeToolTip": "EBankORM\\Models\\CreditType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T04:46:24.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EBankORM\\EBankORM\\Program.cs",
+              "RelativeDocumentMoniker": "EBankORM\\Program.cs",
+              "ToolTip": "D:\\Programming\\Teaching\\CodeAcademy\\Practices\\EBankORM\\EBankORM\\Program.cs",
+              "RelativeToolTip": "EBankORM\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T04:22:12.71Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
